@@ -13,7 +13,7 @@ The paper in `Reference/` reports the reference values of the defects (Table 1).
 - Loads are dead: a first Piola-Kirchhoff traction $\mathbf P\mathbf N = P_0\mathbf N$, a force per unit undeformed length in a fixed direction. They do not follow the deforming boundary.
 - The pin at $(-0.5, -0.5)$ and the roller at $(0.5, -0.5)$ only remove rigid-body motion, because the edge loads are balanced.
 - The measurements are noise-free and taken at the final load. Edge sensors sit on nodes of the reference finite-element mesh.
-- In the Neo-Hookean cases, $p$ is the pressure in $\mathbf P = \mu\mathbf F - p\,\mathbf F^{-T}$. In plane strain it equals $\mu - \sigma_{33}$ of the local phase. Across a bonded inclusion it is discontinuous, so it is compared in each phase separately, away from the interface.
+- In the Neo-Hookean cases, $p$ is the pressure in $\mathbf P = \mu\mathbf F - p \mathbf F^{-T}$. In plane strain it equals $\mu - \sigma_{33}$ of the local phase. Across a bonded inclusion it is discontinuous, so it is compared in each phase separately, away from the interface.
 
 ## What to report, per case
 

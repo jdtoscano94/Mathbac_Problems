@@ -19,10 +19,10 @@ where $\mathbf{F}$ is the $2\times 2$ in-plane deformation gradient (plane strai
 Both materials are incompressible Neo-Hookean, with strain energy $W = \frac{\mu}{2}(I_1 - 3)$ and the constraint $J = 1$, each with its own shear modulus: $\mu = \mu_m$ in the matrix and $\mu = \mu_i$ in the inclusion. The first Piola-Kirchhoff stress is
 
 $$
-\mathbf{P} = \mu\,\mathbf{F} - p\,\mathbf{F}^{-T},
+\mathbf{P} = \mu \mathbf{F} - p \mathbf{F}^{-T},
 $$
 
-where $p(\mathbf{X})$ is the hydrostatic pressure (Lagrange multiplier of the incompressibility constraint), an unknown field. The Cauchy stress is $\boldsymbol{\sigma} = \mu\,\mathbf{F}\mathbf{F}^{T} - p\,\mathbf{I}$.
+where $p(\mathbf{X})$ is the hydrostatic pressure (Lagrange multiplier of the incompressibility constraint), an unknown field. The Cauchy stress is $\boldsymbol{\sigma} = \mu \mathbf{F}\mathbf{F}^{T} - p \mathbf{I}$.
 
 Equilibrium and incompressibility in each phase:
 
@@ -43,7 +43,7 @@ $$
 $$
 
 What is known about the inclusion:
-- It is a disc: $\Omega_i = \left\{ \mathbf{X} : |\mathbf{X}-\mathbf{c}| < R \right\}$, with centre $\mathbf{c} = (X_1^{(c)}, X_2^{(c)})$ and radius $R > 0$.
+- It is a disc: $\Omega_i = \left\lbrace \mathbf{X} : \lvert \mathbf{X}-\mathbf{c} \rvert \lt R \right\rbrace$, with centre $\mathbf{c} = (X_1^{(c)}, X_2^{(c)})$ and radius $R > 0$.
 - It lies strictly inside the plate: $\overline{\Omega_i} \subset (-0.5, 0.5)^2$.
 - Its material is incompressible Neo-Hookean with an unknown shear modulus $\mu_i > 0$.
 
@@ -54,8 +54,8 @@ Nothing else is known about it.
 All conditions are stated on the reference configuration, with $\mathbf{N}$ the outward reference normal.
 
 - **Loaded edges** $X_1 = \pm 0.5$: dead (non-follower) traction, force $P_0$ per unit undeformed length in a fixed direction,
-  $$\mathbf{P}\,\mathbf{N} = P_0\,\mathbf{N}.$$
-- **Unloaded edges** $X_2 = \pm 0.5$: traction-free, $\mathbf{P}\,\mathbf{N} = \mathbf{0}$.
+  $$\mathbf{P} \mathbf{N} = P_0 \mathbf{N}.$$
+- **Unloaded edges** $X_2 = \pm 0.5$: traction-free, $\mathbf{P} \mathbf{N} = \mathbf{0}$.
 - **Interface** $\Gamma_{int} = \partial \Omega_i$: perfect bonding, continuity of displacement and of traction,
   $$\mathbf{u}^{(m)} = \mathbf{u}^{(i)}, \qquad \mathbf{P}^{(m)}\mathbf{N} = \mathbf{P}^{(i)}\mathbf{N}, \qquad \mathbf{X} \in \Gamma_{int},$$
   where the superscripts refer to the matrix and the inclusion and $\mathbf{N}$ is the unit normal of the interface. The pressure is in general discontinuous across it.
