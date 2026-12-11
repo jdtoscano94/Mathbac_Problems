@@ -75,7 +75,7 @@ All conditions are stated on the reference configuration, with $\mathbf{N}$ the 
 | `meas_u.npy` | (40, 2) | measured displacement $(u_1, u_2)$ at those points, at the final load |
 | `meas_group.npy` | (40,) | edge of each point: `BOTTOM`, `RIGHT`, `TOP`, `LEFT` |
 
-The measurements are noise-free. Displacements are large (up to $|\mathbf{u}| \approx 0.51$ on a plate of side 1), so the deformation is strongly nonlinear.
+Rows are ordered BOTTOM (0 to 9), RIGHT (10 to 19), TOP (20 to 29), LEFT (30 to 39), each in increasing coordinate. The measurements are noise-free. Displacements are large (up to $\lvert \mathbf{u} \rvert \approx 0.53$ on a plate of side 1), so the deformation is strongly nonlinear.
 
 ## Inverse problem statement
 
