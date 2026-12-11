@@ -65,7 +65,7 @@ All conditions are stated on the reference configuration, with $\mathbf{N}$ the 
 
 ## Data
 
-**Path:** `data/train/`. All files are plain `.npy` (`np.load(f)`, no pickle).
+**Path:** `Data/case5_soft_inclusion/`. All files are plain `.npy` (`np.load(f)`, no pickle).
 
 ### Measurements
 

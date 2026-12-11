@@ -4,5 +4,5 @@ Problems exchanged between the Brown and UCLA teams of the DARPA MATHBAC program
 
 | Folder | Team | Problem |
 |---|---|---|
-| `Brown/F2/` | Brown | F2, defects in materials: identify a circular inclusion and its stiffness in a hyperelastic plate from 40 boundary displacements. |
+| `Brown/F2/` | Brown | F2, defects in materials: identify voids, slits, and inclusions in a plate from sparse displacement measurements. |
 | `UCLA/` | UCLA | To be added by the UCLA team. |
