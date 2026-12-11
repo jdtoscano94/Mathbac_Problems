@@ -43,9 +43,9 @@ $$
 $$
 
 What is known about the inclusion:
-- It is a disc: $\Omega_i = \left\lbrace \mathbf{X} : \lvert \mathbf{X}-\mathbf{c} \rvert \lt R \right\rbrace$, with centre $\mathbf{c} = (X_1^{(c)}, X_2^{(c)})$ and radius $R > 0$.
+- It is a disc: $\Omega_i = \left\lbrace \mathbf{X} : \lvert \mathbf{X}-\mathbf{c} \rvert \lt R \right\rbrace$, with centre $\mathbf{c} = (X_1^{(c)}, X_2^{(c)})$ and radius $R \gt 0$.
 - It lies strictly inside the plate: $\overline{\Omega_i} \subset (-0.5, 0.5)^2$.
-- Its material is incompressible Neo-Hookean with an unknown shear modulus $\mu_i > 0$.
+- Its material is incompressible Neo-Hookean with an unknown shear modulus $\mu_i \gt 0$.
 
 Nothing else is known about it.
 
