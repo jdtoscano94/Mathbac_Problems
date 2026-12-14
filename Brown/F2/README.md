@@ -8,6 +8,8 @@ A square plate of a rubber-like material (incompressible Neo-Hookean) contains o
 
 **The task is to infer the inclusion from these 40 boundary measurements: its centre, its radius, and its shear modulus.** These four numbers are the unknown parameters. Everything else is known: the equations of the plate, the load, the supports, and the material around the inclusion. Along with the four parameters, we ask for the full displacement and pressure fields in the plate.
 
+**Solve it with a physics-informed neural network (PINN) that learns these four parameters.** The same holds for every other case.
+
 This is case 5 of Zhang, Dao, Karniadakis, and Suresh, "Analyses of internal structures and defects in materials using physics-informed neural networks", *Science Advances* 8, eabk0644 (2022). The folder also holds the paper's other inverse cases, listed in the table below, all with the same layout. The rest of this README describes case 5 in detail; every other case has its own problem statement in `Instructions/`.
 
 ## Cases

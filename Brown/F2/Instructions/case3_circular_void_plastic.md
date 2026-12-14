@@ -75,3 +75,7 @@ Rows are ordered BOTTOM (0 to 9), RIGHT (10 to 19), TOP (20 to 29), LEFT (30 to 
 ## Inverse problem statement
 
 Given only the 40 boundary displacement measurements, the known material ($E$, $\nu$, $\sigma_Y$, $n$, $\alpha$), the load ($P_0$), the boundary conditions and what is known about the void, find the void $E_v$ (centre $\mathbf{c}$, radius $R$) and the displacement field $\mathbf{u}$ on $\Omega = S \setminus \overline{E_v}$ such that $\mathbf{u}$ satisfies the governing equations and boundary conditions on $\Omega$ and matches the measured displacements at the measurement points.
+
+## Method
+
+Solve the problem with a physics-informed neural network (PINN) that learns the centre and radius of the void.

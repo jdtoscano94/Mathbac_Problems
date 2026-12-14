@@ -81,3 +81,6 @@ Rows are ordered BOTTOM (0 to 9), RIGHT (10 to 19), TOP (20 to 29), LEFT (30 to 
 
 Given only the 40 boundary displacement measurements, the known matrix material ($\mu_m$), the load ($P_0$), the boundary and interface conditions and what is known about the inclusion, find the inclusion (centre $\mathbf{c}$, radius $R$, shear modulus $\mu_i$) and fields $\mathbf{u}$, $p$ on $S$ such that $\mathbf{u}, p$ satisfy the governing equations in each phase, the boundary and interface conditions, and $\mathbf{u}$ matches the measured displacements at the measurement points.
 
+## Method
+
+Solve the problem with a physics-informed neural network (PINN) that learns the centre, radius, and shear modulus of the inclusion.

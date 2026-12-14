@@ -2,6 +2,10 @@
 
 These apply to every F2 case. Each case has its own problem statement in this folder (for example `case5_soft_inclusion.md`) and its own data folder in `Data/`.
 
+## Method
+
+Solve each case with a physics-informed neural network (PINN) that learns the unknown parameters of the defect, such as the location, radius, and shear modulus of the inclusion in case 5.
+
 ## Blind solving
 
 The paper in `Reference/` reports the reference values of the defects (Table 1). When an agent or an automated pipeline solves a case, withhold the paper and its supplement from it, as we do in our own runs. The problem statement and the data are the only inputs it should see.

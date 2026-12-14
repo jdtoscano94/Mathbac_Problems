@@ -80,3 +80,7 @@ Rows are ordered by line in the order above (rows 0 to 9, 10 to 19, 20 to 29, 30
 ## Inverse problem statement
 
 Given only the 40 interior displacement measurements, the known material ($\mu$), the load ($P_0$), the half-width $W$, the boundary conditions and what is known about the slit, find the slit $E$ (tip centres $\mathbf{X}^{(1)}$ and $\mathbf{X}^{(2)}$) and fields $\mathbf{u}$, $p$ on $\Omega = S \setminus \overline{E}$ such that $\mathbf{u}, p$ satisfy the governing equations and boundary conditions on $\Omega$ and $\mathbf{u}$ matches the measured displacements at the measurement points.
+
+## Method
+
+Solve the problem with a physics-informed neural network (PINN) that learns the two tip centres of the slit.
